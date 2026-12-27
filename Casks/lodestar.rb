@@ -1,6 +1,6 @@
 cask "lodestar" do
-  version "0.62.2"
-  sha256 "4d461283ac2bdc54520952e3269b15971a2c58abf2a2dc6a5a135310cd6fd739"
+  version "0.62.3"
+  sha256 "e39413230f0944221c277fa0b6b73676eca9917670fcfabcfcd6dc1112a0c5b2"
 
   url "https://github.com/Vaccone-Software/lodestar/releases/download/v#{version}/lodestar-#{version}.zip"
   name "Lodestar"
